@@ -1,0 +1,14 @@
+# Entorno virtual local
+env/
+venv/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del sistema u operaciones ocultas
+.DS_Store
+Thumbs.db
